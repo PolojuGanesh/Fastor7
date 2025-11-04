@@ -1,0 +1,65 @@
+.restaurant-list {
+  text-align: center;
+  padding: 20px;
+}
+
+.restaurant-list h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.restaurant-list ul {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+.restaurant-list li {
+  width: 100%;
+  max-width: 260px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  background-color: white;
+  transition: 0.3s;
+}
+
+.restaurant-list li:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.restaurant-list img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+}
+
+.restaurant-list p {
+  padding: 12px;
+  font-weight: 600;
+  font-size: 1rem;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .restaurant-list h2 {
+    font-size: 1.6rem;
+  }
+  .restaurant-list ul {
+    gap: 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .restaurant-list h2 {
+    font-size: 1.4rem;
+  }
+  .restaurant-list li {
+    max-width: 90%;
+  }
+}
